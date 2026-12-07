@@ -180,6 +180,7 @@ def build():
 <table><thead><tr><th>Hasta el</th><th>Qué presentar</th></tr></thead><tbody id="tb">{filas}</tbody></table>
 <div class="cta" style="background:#e0e7ff"><b>¿Hay ayudas para tu actividad?</b> Te mandamos en 48 h un informe con las subvenciones abiertas para tu actividad y tu comunidad, sacadas de la base de datos oficial (BDNS). Si no encontramos ninguna, te devolvemos el dinero.<br><a class="btn" href="{AYUDAS}">Pedir el informe (19 €)</a></div>
 <h2>Preguntas frecuentes</h2>{faq_html}
+<h2>Respuestas rápidas</h2><ul>{"".join(f'<li><a href="{BASE}{s}/">{html.escape(h)}</a></li>' for s, _, h, _, _ in LANDINGS)}</ul>
 </main>
 <footer>Fechas calculadas el {REVISADO} a partir de las reglas del calendario del contribuyente 2026 de la AEAT y de la Ley 39/2015 (días inhábiles); cambio de base de cotización según el art. 308 de la Ley General de la Seguridad Social.
 No sustituye al calendario oficial ni a tu gestoría. Página hecha con ayuda de inteligencia artificial y revisada a mano. Herramienta gratuita de OrdenEnCasa.</footer>
@@ -200,14 +201,72 @@ L.push('BEGIN:VEVENT','UID:'+f+'-'+e.g+'-'+i+'@calendario-fiscal-2027','DTSTAMP:
 L.push('END:VCALENDAR');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([L.join('\\r\\n')],{{type:'text/calendar'}}));a.download='plazos-fiscales-2027.ics';a.click()}};
 </script></body></html>"""
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(page)
+    urls = [BASE] + landings()
     open(os.path.join(OUT, "robots.txt"), "w", encoding="utf-8").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
     open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8").write(
-        f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{BASE}</loc><lastmod>2026-12-07</lastmod></url></urlset>\n')
+        '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+        + "".join(f"<url><loc>{u}</loc><lastmod>2026-12-07</lastmod></url>" for u in urls) + "</urlset>\n")
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     with open(os.path.join(OUT, "..", "resumen.txt"), "w", encoding="utf-8") as fh:
         for e in EV:
             fh.write(f"{e['f']} {e['g']:12} {e['t']}\n")
     print(len(EV), "eventos")
+
+
+LANDINGS = [
+    ("plazo-modelo-303-cuarto-trimestre-2026", ["iva"],
+     "Plazo del modelo 303 del cuarto trimestre de 2026",
+     f"Hasta el {fecha_larga(habil(2027, 1, 30).isoformat())}. El plazo normal acaba el 30 de enero, pero en 2027 cae en sábado y pasa al siguiente día hábil. En el mismo plazo va el modelo 390, el resumen anual del IVA.",
+     "Si pagas domiciliando el cargo en el banco, el plazo para domiciliar acaba unos días antes (en 2026 fue el 27 de enero). Si te sale a devolver o a compensar, también lo presentas en este plazo."),
+    ("plazo-modelo-130-cuarto-trimestre-2026", ["directa", "modulos"],
+     "Plazo del modelo 130 (y 131) del cuarto trimestre de 2026",
+     f"Hasta el {fecha_larga(habil(2027, 1, 30).isoformat())}, porque el 30 de enero de 2027 es sábado. El 131 (módulos) tiene el mismo plazo.",
+     "El 130 es el pago fraccionado del IRPF de los autónomos en estimación directa. Si en 2026 más del 70 % de tus ingresos llevaron retención, normalmente no tienes que presentarlo."),
+    ("modelo-347-2026-plazo", ["terceros"],
+     "Plazo del modelo 347 de 2026",
+     f"Hasta el {fecha_larga(habil(2027, 2, 28).isoformat())}. El plazo es el mes de febrero, y el 28 de febrero de 2027 cae en domingo.",
+     "El 347 recoge las operaciones de más de 3.005,06 € (IVA incluido) en el año con un mismo cliente o proveedor. Las que ya van en otros modelos, como las del 349 o las que llevan retención, normalmente no se incluyen."),
+    ("modelos-190-180-2026-plazo", ["trabajadores", "alquiler"],
+     "Plazo de los modelos 190 y 180 de 2026",
+     f"Hasta el {fecha_larga(habil(2027, 1, 31).isoformat())}, porque el 31 de enero de 2027 es domingo. El 111 y el 115 del cuarto trimestre vencen antes: el {fecha_larga(habil(2027, 1, 20).isoformat())}.",
+     "El 190 resume las retenciones del año (nóminas y facturas de profesionales) y el 180 las del alquiler del local. Los dos son informativos: no se paga nada con ellos."),
+    ("cambio-base-cotizacion-autonomos-2027", ["reta"],
+     "Cambiar la base de cotización de autónomos en 2027: fechas",
+     "Puedes cambiarla hasta seis veces al año. Si lo pides hasta el 28 de febrero, se aplica desde el 1 de marzo; hasta el 30 de abril, desde el 1 de mayo; y así cada dos meses, hasta el 31 de diciembre para el 1 de enero de 2028.",
+     "Se solicita en Import@ss, en la web de la Seguridad Social. Sirve para ajustar la cuota a lo que de verdad prevés ganar y evitar una regularización grande después."),
+    ("fechas-trimestres-autonomos-2027", ["iva", "directa"],
+     "Fechas de los trimestres de autónomos en 2027",
+     "Primer trimestre: del 1 al 20 de abril. Segundo: del 1 al 20 de julio. Tercero: del 1 al 20 de octubre. El cuarto de 2027 se presenta en enero de 2028 (hasta el lunes 31 de enero, porque el 30 es domingo).",
+     "El cuarto trimestre de 2026 se presenta hasta el lunes 1 de febrero de 2027. Si domicilias el pago, el plazo para domiciliar acaba unos 5 días antes."),
+]
+
+
+def landings():
+    urls = []
+    for slug_, grupos, h1, resp, extra in LANDINGS:
+        filas = "".join(f'<tr><td class="f">{fecha_larga(e["f"])}</td><td><b>{html.escape(e["t"])}</b><br><span style="color:#6b7280">{html.escape(e["d"])}</span></td></tr>'
+                        for e in EV if e["g"] in grupos)
+        subs = "".join(f'<a class="btn" href="https://calendar.google.com/calendar/r?cid={BASE.replace("https://", "webcal://")}ics/{g}.ics">Añadir a Google Calendar</a>'
+                       f'<a class="btn alt" href="{BASE.replace("https://", "webcal://")}ics/{g}.ics">iPhone / Outlook</a>' for g in grupos[:1])
+        ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": h1 + "?", "acceptedAnswer": {"@type": "Answer", "text": resp}}]}, ensure_ascii=False)
+        pg = f"""<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{html.escape(h1)}</title><meta name="description" content="{html.escape(resp[:155])}"><link rel="canonical" href="{BASE}{slug_}/">
+<style>{CSS}</style><script type="application/ld+json">{ld}</script></head><body>
+<header><h1>{html.escape(h1)}</h1><p>Respuesta corta, fechas de todo 2027 y aviso en tu móvil.</p></header><main>
+<div class="box" style="border:2px solid #1e3a8a"><b>Respuesta:</b> {html.escape(resp)}</div>
+<p>{html.escape(extra)}</p>
+<p class="aviso">Fechas calculadas el {REVISADO} con las reglas de la Agencia Tributaria; el calendario oficial de 2027 aún no está publicado. Compruébalas en el <a href="{AEAT}">calendario del contribuyente</a>. No es asesoramiento fiscal.</p>
+<div class="box"><b>Que no se te pase:</b> añade estas fechas a tu calendario con aviso 7 y 2 días antes.<br>{subs}
+<br><a href="{BASE}">O elige tu caso completo (303, 130, 111, 115, 349, 347, renta…)</a></div>
+<h2>Todas las fechas de 2027</h2><table><thead><tr><th>Hasta el</th><th>Qué presentar</th></tr></thead><tbody>{filas}</tbody></table>
+<div class="cta"><b>Para preparar el trimestre en minutos:</b> plantilla de facturación para autónomos 2027 (Excel y Google Sheets) con IVA e IRPF calculados y resumen por trimestre.<br>
+<a class="btn" href="{ETSY_AUT}">Ver plantillas para autónomos</a></div>
+</main><footer>Página hecha con ayuda de inteligencia artificial y revisada a mano. Herramienta gratuita de OrdenEnCasa · <a href="{BASE}">Calendario fiscal 2027</a></footer></body></html>"""
+        os.makedirs(os.path.join(OUT, slug_), exist_ok=True)
+        open(os.path.join(OUT, slug_, "index.html"), "w", encoding="utf-8").write(pg)
+        urls.append(f"{BASE}{slug_}/")
+    return urls
 
 
 if __name__ == "__main__":
