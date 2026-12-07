@@ -1,0 +1,890 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OrdenEnCasa//Calendario fiscal 2027//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Calendario fiscal 2027 autónomos
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+BEGIN:VEVENT
+UID:2027-01-20-alquiler-a77700f0@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Modelo 115 (retenciones del alquiler)
+DESCRIPTION:4.º trimestre de 2026. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-trabajadores-36dec002@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Modelo 111 (retenciones)
+DESCRIPTION:4.º trimestre de 2026. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-alquiler-15d6e027@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Modelo 180 (resumen anual del alquiler)
+DESCRIPTION:Año 2026. El 31 de enero cae en domingo: el plazo pasa al lune
+ s. Fecha calculada el 07/12/2026\; compruébala en el calendario del contr
+ ibuyente de la AEAT. https://ape-autonomous.github.io/calendario-fiscal-20
+ 27/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-directa-987d54ce@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Modelo 130 (IRPF\, estimación directa)
+DESCRIPTION:4.º trimestre de 2026. El 30 de enero cae en sábado: el plazo
+  pasa al lunes. Fecha calculada el 07/12/2026\; compruébala en el calenda
+ rio del contribuyente de la AEAT. https://ape-autonomous.github.io/calenda
+ rio-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-iva-24c39a85@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Modelos 303 y 390 (IVA)
+DESCRIPTION:4.º trimestre de 2026 y resumen anual del IVA de 2026. El 30 d
+ e enero cae en sábado: el plazo pasa al lunes. Fecha calculada el 07/12/2
+ 026\; compruébala en el calendario del contribuyente de la AEAT. https://
+ ape-autonomous.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-modulos-f4460b43@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Modelo 131 (IRPF\, módulos)
+DESCRIPTION:4.º trimestre de 2026. El 30 de enero cae en sábado: el plazo
+  pasa al lunes. Fecha calculada el 07/12/2026\; compruébala en el calenda
+ rio del contribuyente de la AEAT. https://ape-autonomous.github.io/calenda
+ rio-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-trabajadores-4b1b83e9@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Modelo 190 (resumen anual de retenciones)
+DESCRIPTION:Año 2026. El 31 de enero cae en domingo: el plazo pasa al lune
+ s. Fecha calculada el 07/12/2026\; compruébala en el calendario del contr
+ ibuyente de la AEAT. https://ape-autonomous.github.io/calendario-fiscal-20
+ 27/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-ue-3b68615c@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Modelo 349 (operaciones con la UE)
+DESCRIPTION:4.º trimestre de 2026. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-reta-8213af4e@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último día para pedir el cambio de base de cotización
+DESCRIPTION:Con efectos del 1 de marzo. Se pide en Import@ss (Seguridad Soc
+ ial). Fecha calculada el 07/12/2026\; compruébala en el calendario del co
+ ntribuyente de la AEAT. https://ape-autonomous.github.io/calendario-fiscal
+ -2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-terceros-6a4656d2@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Modelo 347 (operaciones con terceros)
+DESCRIPTION:Año 2026. El 28 de febrero cae en domingo: el plazo pasa al lu
+ nes. Fecha calculada el 07/12/2026\; compruébala en el calendario del con
+ tribuyente de la AEAT. https://ape-autonomous.github.io/calendario-fiscal-
+ 2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-20-alquiler-a77700f0@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Modelo 115 (retenciones del alquiler)
+DESCRIPTION:1.er trimestre de 2027. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-20-directa-987d54ce@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Modelo 130 (IRPF\, estimación directa)
+DESCRIPTION:1.er trimestre de 2027. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-20-iva-6ceb10db@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Modelo 303 (IVA)
+DESCRIPTION:1.er trimestre de 2027. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-20-modulos-f4460b43@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Modelo 131 (IRPF\, módulos)
+DESCRIPTION:1.er trimestre de 2027. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-20-trabajadores-36dec002@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Modelo 111 (retenciones)
+DESCRIPTION:1.er trimestre de 2027. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-20-ue-3b68615c@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Modelo 349 (operaciones con la UE)
+DESCRIPTION:1.er trimestre de 2027. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-30-reta-8213af4e@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Último día para pedir el cambio de base de cotización
+DESCRIPTION:Con efectos del 1 de mayo. Se pide en Import@ss (Seguridad Soci
+ al). Fecha calculada el 07/12/2026\; compruébala en el calendario del con
+ tribuyente de la AEAT. https://ape-autonomous.github.io/calendario-fiscal-
+ 2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-30-reta-8213af4e@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Último día para pedir el cambio de base de cotización
+DESCRIPTION:Con efectos del 1 de julio. Se pide en Import@ss (Seguridad Soc
+ ial). Fecha calculada el 07/12/2026\; compruébala en el calendario del co
+ ntribuyente de la AEAT. https://ape-autonomous.github.io/calendario-fiscal
+ -2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-30-todos-08cb7955@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Fin de la campaña de la Renta 2026
+DESCRIPTION:Modelo 100. Si sale a pagar y lo domicilias\, el plazo acaba un
+ os días antes (en 2026 fue el 25 de junio). La AEAT anuncia la fecha de i
+ nicio\, normalmente a primeros de abril. Fecha calculada el 07/12/2026\; c
+ ompruébala en el calendario del contribuyente de la AEAT. https://ape-aut
+ onomous.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-20-alquiler-a77700f0@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Modelo 115 (retenciones del alquiler)
+DESCRIPTION:2.º trimestre de 2027. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-20-directa-987d54ce@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Modelo 130 (IRPF\, estimación directa)
+DESCRIPTION:2.º trimestre de 2027. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-20-iva-6ceb10db@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Modelo 303 (IVA)
+DESCRIPTION:2.º trimestre de 2027. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-20-modulos-f4460b43@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Modelo 131 (IRPF\, módulos)
+DESCRIPTION:2.º trimestre de 2027. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-20-trabajadores-36dec002@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Modelo 111 (retenciones)
+DESCRIPTION:2.º trimestre de 2027. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-20-ue-3b68615c@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Modelo 349 (operaciones con la UE)
+DESCRIPTION:2.º trimestre de 2027. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-31-reta-8213af4e@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Último día para pedir el cambio de base de cotización
+DESCRIPTION:Con efectos del 1 de septiembre. Se pide en Import@ss (Segurida
+ d Social). Fecha calculada el 07/12/2026\; compruébala en el calendario d
+ el contribuyente de la AEAT. https://ape-autonomous.github.io/calendario-f
+ iscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-20-alquiler-a77700f0@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Modelo 115 (retenciones del alquiler)
+DESCRIPTION:3.er trimestre de 2027. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-20-directa-987d54ce@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Modelo 130 (IRPF\, estimación directa)
+DESCRIPTION:3.er trimestre de 2027. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-20-iva-6ceb10db@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Modelo 303 (IVA)
+DESCRIPTION:3.er trimestre de 2027. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-20-modulos-f4460b43@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Modelo 131 (IRPF\, módulos)
+DESCRIPTION:3.er trimestre de 2027. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-20-trabajadores-36dec002@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Modelo 111 (retenciones)
+DESCRIPTION:3.er trimestre de 2027. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-20-ue-3b68615c@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Modelo 349 (operaciones con la UE)
+DESCRIPTION:3.er trimestre de 2027. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-31-reta-8213af4e@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Último día para pedir el cambio de base de cotización
+DESCRIPTION:Con efectos del 1 de noviembre. Se pide en Import@ss (Seguridad
+  Social). Fecha calculada el 07/12/2026\; compruébala en el calendario de
+ l contribuyente de la AEAT. https://ape-autonomous.github.io/calendario-fi
+ scal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-31-reta-8213af4e@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Último día para pedir el cambio de base de cotización
+DESCRIPTION:Con efectos del 1 de enero de 2028. Se pide en Import@ss (Segur
+ idad Social). Fecha calculada el 07/12/2026\; compruébala en el calendari
+ o del contribuyente de la AEAT. https://ape-autonomous.github.io/calendari
+ o-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-31-todos-e8c156c7@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Último día para renunciar a módulos o al régimen simplificado p
+ ara 2028
+DESCRIPTION:Modelo 036 o 037\, durante diciembre. Solo si quieres cambiar d
+ e régimen el año que viene. Fecha calculada el 07/12/2026\; compruébala
+  en el calendario del contribuyente de la AEAT. https://ape-autonomous.git
+ hub.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-01-20-alquiler-a77700f0@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20280120
+DTEND;VALUE=DATE:20280121
+SUMMARY:Modelo 115 (retenciones del alquiler)
+DESCRIPTION:4.º trimestre de 2027. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-01-20-trabajadores-36dec002@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20280120
+DTEND;VALUE=DATE:20280121
+SUMMARY:Modelo 111 (retenciones)
+DESCRIPTION:4.º trimestre de 2027. Fecha calculada el 07/12/2026\; compru
+ ébala en el calendario del contribuyente de la AEAT. https://ape-autonomo
+ us.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-01-31-directa-987d54ce@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20280131
+DTEND;VALUE=DATE:20280201
+SUMMARY:Modelo 130 (IRPF\, estimación directa)
+DESCRIPTION:4.º trimestre de 2027. El 30 de enero de 2028 cae en domingo: 
+ el plazo pasa al lunes. Fecha calculada el 07/12/2026\; compruébala en el
+  calendario del contribuyente de la AEAT. https://ape-autonomous.github.io
+ /calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-01-31-iva-24c39a85@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20280131
+DTEND;VALUE=DATE:20280201
+SUMMARY:Modelos 303 y 390 (IVA)
+DESCRIPTION:4.º trimestre de 2027. El 30 de enero de 2028 cae en domingo: 
+ el plazo pasa al lunes. Fecha calculada el 07/12/2026\; compruébala en el
+  calendario del contribuyente de la AEAT. https://ape-autonomous.github.io
+ /calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-01-31-modulos-f4460b43@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20280131
+DTEND;VALUE=DATE:20280201
+SUMMARY:Modelo 131 (IRPF\, módulos)
+DESCRIPTION:4.º trimestre de 2027. El 30 de enero de 2028 cae en domingo: 
+ el plazo pasa al lunes. Fecha calculada el 07/12/2026\; compruébala en el
+  calendario del contribuyente de la AEAT. https://ape-autonomous.github.io
+ /calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-01-31-ue-3b68615c@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20280131
+DTEND;VALUE=DATE:20280201
+SUMMARY:Modelo 349 (operaciones con la UE)
+DESCRIPTION:4.º trimestre de 2027. El 30 de enero de 2028 cae en domingo: 
+ el plazo pasa al lunes. Fecha calculada el 07/12/2026\; compruébala en el
+  calendario del contribuyente de la AEAT. https://ape-autonomous.github.io
+ /calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

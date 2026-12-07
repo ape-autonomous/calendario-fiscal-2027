@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OrdenEnCasa//Calendario fiscal 2027//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Plazos 2027 · Operaciones de más de 3.005,06 € con alguien
+  (347)
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+BEGIN:VEVENT
+UID:2027-03-01-terceros-6a4656d2@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Modelo 347 (operaciones con terceros)
+DESCRIPTION:Año 2026. El 28 de febrero cae en domingo: el plazo pasa al lu
+ nes. Fecha calculada el 07/12/2026\; compruébala en el calendario del con
+ tribuyente de la AEAT. https://ape-autonomous.github.io/calendario-fiscal-
+ 2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OrdenEnCasa//Calendario fiscal 2027//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Plazos 2027 · Cambiar mi base de cotización (Seguridad Socia
+ l)
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+BEGIN:VEVENT
+UID:2027-02-28-reta-8213af4e@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Último día para pedir el cambio de base de cotización
+DESCRIPTION:Con efectos del 1 de marzo. Se pide en Import@ss (Seguridad Soc
+ ial). Fecha calculada el 07/12/2026\; compruébala en el calendario del co
+ ntribuyente de la AEAT. https://ape-autonomous.github.io/calendario-fiscal
+ -2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-30-reta-8213af4e@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Último día para pedir el cambio de base de cotización
+DESCRIPTION:Con efectos del 1 de mayo. Se pide en Import@ss (Seguridad Soci
+ al). Fecha calculada el 07/12/2026\; compruébala en el calendario del con
+ tribuyente de la AEAT. https://ape-autonomous.github.io/calendario-fiscal-
+ 2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-30-reta-8213af4e@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Último día para pedir el cambio de base de cotización
+DESCRIPTION:Con efectos del 1 de julio. Se pide en Import@ss (Seguridad Soc
+ ial). Fecha calculada el 07/12/2026\; compruébala en el calendario del co
+ ntribuyente de la AEAT. https://ape-autonomous.github.io/calendario-fiscal
+ -2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-31-reta-8213af4e@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Último día para pedir el cambio de base de cotización
+DESCRIPTION:Con efectos del 1 de septiembre. Se pide en Import@ss (Segurida
+ d Social). Fecha calculada el 07/12/2026\; compruébala en el calendario d
+ el contribuyente de la AEAT. https://ape-autonomous.github.io/calendario-f
+ iscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-31-reta-8213af4e@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Último día para pedir el cambio de base de cotización
+DESCRIPTION:Con efectos del 1 de noviembre. Se pide en Import@ss (Seguridad
+  Social). Fecha calculada el 07/12/2026\; compruébala en el calendario de
+ l contribuyente de la AEAT. https://ape-autonomous.github.io/calendario-fi
+ scal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-31-reta-8213af4e@calendario-fiscal-2027
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Último día para pedir el cambio de base de cotización
+DESCRIPTION:Con efectos del 1 de enero de 2028. Se pide en Import@ss (Segur
+ idad Social). Fecha calculada el 07/12/2026\; compruébala en el calendari
+ o del contribuyente de la AEAT. https://ape-autonomous.github.io/calendari
+ o-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
