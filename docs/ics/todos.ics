@@ -7,16 +7,38 @@ X-WR-CALNAME:Plazos 2027 · Renta y avisos para todos
 X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
+UID:2027-03-31-todos-aedfc2ec@calendario-fiscal-2027
+DTSTAMP:20261224T220000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Marzo: plazo para acogerte en 2027 a las novedades de IVA anual o d
+ el 130
+DESCRIPTION:Modelo 036\, durante marzo de 2027. Solo si quieres el régimen
+  anual de IVA para pequeños empresarios o el nuevo cálculo del pago frac
+ cionado. Revisada el 24/12/2026\; calendario oficial en la web de la AEAT.
+  https://ape-autonomous.github.io/calendario-fiscal-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 7 días
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Plazo fiscal en 2 días
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-06-30-todos-08cb7955@calendario-fiscal-2027
-DTSTAMP:20261207T120000Z
+DTSTAMP:20261224T220000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Fin de la campaña de la Renta 2026
-DESCRIPTION:Modelo 100. Si sale a pagar y lo domicilias\, el plazo acaba un
- os días antes (en 2026 fue el 25 de junio). La AEAT anuncia la fecha de i
- nicio\, normalmente a primeros de abril. Fecha calculada el 07/12/2026\; c
- ompruébala en el calendario del contribuyente de la AEAT. https://ape-aut
- onomous.github.io/calendario-fiscal-2027/
+DESCRIPTION:Modelo 100. Del 6 de abril al 30 de junio. Si sale a pagar y lo
+  domicilias\, hasta el 25 de junio. Revisada el 24/12/2026\; calendario of
+ icial en la web de la AEAT. https://ape-autonomous.github.io/calendario-fi
+ scal-2027/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -31,15 +53,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-31-todos-e8c156c7@calendario-fiscal-2027
-DTSTAMP:20261207T120000Z
+DTSTAMP:20261224T220000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:Último día para renunciar a módulos o al régimen simplificado p
  ara 2028
 DESCRIPTION:Modelo 036 o 037\, durante diciembre. Solo si quieres cambiar d
- e régimen el año que viene. Fecha calculada el 07/12/2026\; compruébala
-  en el calendario del contribuyente de la AEAT. https://ape-autonomous.git
- hub.io/calendario-fiscal-2027/
+ e régimen el año que viene. Revisada el 24/12/2026\; calendario oficial 
+ en la web de la AEAT. https://ape-autonomous.github.io/calendario-fiscal-2
+ 027/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

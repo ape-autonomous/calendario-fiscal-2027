@@ -1,10 +1,11 @@
 """Web gratuita 'Calendario fiscal 2027 para autónomos' con aviso en el calendario del móvil (.ics) -> embudo a Etsy y Gumroad.
 
-Fechas: calculadas con las reglas del Calendario del contribuyente 2026 de la AEAT
+Fechas de 2027 contrastadas el 24/12/2026 con el calendario oficial 2027 (las de enero de 2028 siguen calculadas).
+Origen del cálculo inicial: reglas del Calendario del contribuyente 2026 de la AEAT
 (plazos-presentacion-autoliquidaciones-domiciliacion-bancaria, página actualizada 07/10/2026)
 y la regla de días inhábiles (último día inhábil -> primer día hábil siguiente).
 source: https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente/calendario-contribuyente-2026/plazos-presentacion-autoliquidaciones-domiciliacion-bancaria.html
-updated_at: 2026-12-07 · reviewed_by: null  (el calendario oficial 2027 de la AEAT aún no estaba publicado)
+updated_at: 2026-12-24 · reviewed_by: null · fuente oficial: https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente/calendario-contribuyente-2027.html
 """
 import datetime as dt
 import hashlib
@@ -16,8 +17,9 @@ BASE = "https://ape-autonomous.github.io/calendario-fiscal-2027/"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs")
 ETSY_AUT = "https://www.etsy.com/es/shop/OrdenEnCasa?search_query=autonomos&utm_source=web_fiscal&utm_medium=referral"
 AYUDAS = "https://conchamiguel.gumroad.com/l/informe-ayudas"
-AEAT = "https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente.html"
-REVISADO = "07/12/2026"
+AEAT = "https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente/calendario-contribuyente-2027.html"
+NOVEDADES = "https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente/calendario-contribuyente-2027/novedades-ano.html"
+REVISADO = "24/12/2026"
 
 # Festivos nacionales 2027 y 2028 (enero) que pueden mover un plazo
 FEST = {dt.date(2027, 1, 1), dt.date(2027, 1, 6), dt.date(2027, 3, 26), dt.date(2027, 5, 1), dt.date(2027, 8, 15),
@@ -34,7 +36,7 @@ def habil(y, m, d):
 
 GRUPOS = [
     ("iva", "Presento IVA (modelo 303)", "La mayoría de autónomos. No marcar si estás exento de IVA (por ejemplo, algunas actividades sanitarias o de formación)."),
-    ("directa", "Estimación directa (modelo 130)", "Pago fraccionado del IRPF. Si más del 70 % de tus ingresos llevan retención, normalmente no lo presentas."),
+    ("directa", "Estimación directa (modelo 130)", "Pago fraccionado del IRPF. Desde 2027 no estás obligado si facturaste menos de 85.000 € y tu última renta salió a devolver al menos lo adelantado; los profesionales con 70 % de ingresos con retención siguen exentos."),
     ("modulos", "Módulos (modelo 131)", "Estimación objetiva. No se presenta a la vez que el 130."),
     ("trabajadores", "Tengo trabajadores o pago a profesionales (111 y 190)", "Retenciones de nóminas y facturas de profesionales."),
     ("alquiler", "Alquilo un local u oficina (115 y 180)", "Retenciones del alquiler del local."),
@@ -72,7 +74,7 @@ for (y, m, nombre) in [(2027, 4, "1.er trimestre de 2027"), (2027, 7, "2.º trim
     ev(d, "alquiler", "Modelo 115 (retenciones del alquiler)", nombre + ".")
     ev(d, "ue", "Modelo 349 (operaciones con la UE)", nombre + ".")
 
-ev(habil(2027, 6, 30), "todos", "Fin de la campaña de la Renta 2026", "Modelo 100. Si sale a pagar y lo domicilias, el plazo acaba unos días antes (en 2026 fue el 25 de junio). La AEAT anuncia la fecha de inicio, normalmente a primeros de abril.")
+ev(habil(2027, 6, 30), "todos", "Fin de la campaña de la Renta 2026", "Modelo 100. Del 6 de abril al 30 de junio. Si sale a pagar y lo domicilias, hasta el 25 de junio.")
 ev(dt.date(2027, 12, 31), "todos", "Último día para renunciar a módulos o al régimen simplificado para 2028", "Modelo 036 o 037, durante diciembre. Solo si quieres cambiar de régimen el año que viene.")
 
 # Enero 2028: 4.º trimestre de 2027
@@ -89,6 +91,9 @@ for (y, m, d, efecto) in [(2027, 2, 28, "1 de marzo"), (2027, 4, 30, "1 de mayo"
     ev(dt.date(y, m, d), "reta", "Último día para pedir el cambio de base de cotización",
        f"Con efectos del {efecto}. Se pide en Import@ss (Seguridad Social).")
 
+ev(dt.date(2027, 3, 31), "todos", "Marzo: plazo para acogerte en 2027 a las novedades de IVA anual o del 130",
+   "Modelo 036, durante marzo de 2027. Solo si quieres el régimen anual de IVA para pequeños empresarios o el nuevo cálculo del pago fraccionado.")
+
 EV.sort(key=lambda e: (e["f"], e["g"]))
 
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
@@ -98,11 +103,11 @@ DSEM = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "doming
 def ics(eventos, nombre):
     L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//OrdenEnCasa//Calendario fiscal 2027//ES", "CALSCALE:GREGORIAN",
          "METHOD:PUBLISH", f"X-WR-CALNAME:{nombre}", "X-WR-TIMEZONE:Europe/Madrid", "REFRESH-INTERVAL;VALUE=DURATION:P1D"]
-    stamp = "20261207T120000Z"
+    stamp = "20261224T220000Z"
     for i, e in enumerate(eventos):
         f = dt.date.fromisoformat(e["f"])
         uid = f"{e['f']}-{e['g']}-{hashlib.md5(e['t'].encode()).hexdigest()[:8]}@calendario-fiscal-2027"
-        desc = (e["d"] + " Fecha calculada el " + REVISADO + "; compruébala en el calendario del contribuyente de la AEAT. " + BASE).replace(",", "\\,").replace(";", "\\;")
+        desc = (e["d"] + " Revisada el " + REVISADO + "; calendario oficial en la web de la AEAT. " + BASE).replace(",", "\\,").replace(";", "\\;")
         L += ["BEGIN:VEVENT", f"UID:{uid}", f"DTSTAMP:{stamp}", f"DTSTART;VALUE=DATE:{f:%Y%m%d}",
               f"DTEND;VALUE=DATE:{(f + dt.timedelta(days=1)):%Y%m%d}", f"SUMMARY:{e['t'].replace(',', chr(92) + ',')}",
               f"DESCRIPTION:{desc}", "TRANSP:TRANSPARENT",
@@ -156,7 +161,7 @@ def build():
     faq = [
         ("¿Cuándo se presenta el modelo 303 del cuarto trimestre de 2026?", f"Hasta el {fecha_larga(habil(2027, 1, 30).isoformat())}, porque el 30 de enero de 2027 cae en sábado y el plazo pasa al siguiente día hábil. Si lo pagas domiciliado, el plazo de domiciliación acaba unos días antes."),
         ("¿Cuándo se presentan los trimestres de 2027?", "Del 1 al 20 de abril, del 1 al 20 de julio y del 1 al 20 de octubre de 2027 el primer, segundo y tercer trimestre; el cuarto, en enero de 2028."),
-        ("¿El calendario es oficial?", f"No. Las fechas están calculadas el {REVISADO} con las reglas del calendario del contribuyente de la AEAT, porque el calendario oficial de 2027 aún no estaba publicado. Si te suscribes, tu calendario se actualizará solo cuando lo revisemos con el oficial."),
+        ("¿El calendario es oficial?", f"No es una página de la Agencia Tributaria. Las fechas de 2027 se contrastaron el {REVISADO} con su calendario oficial; las de enero de 2028 son calculadas. Si te suscribes, tu calendario se actualiza solo si algo cambia."),
         ("¿Me avisa antes del plazo?", "Sí. Cada plazo lleva dos avisos: 7 días antes (te da margen si pagas domiciliado) y 2 días antes."),
     ]
     faq_html = "".join(f"<h3>{html.escape(q)}</h3><p>{html.escape(a)}</p>" for q, a in faq)
@@ -169,7 +174,8 @@ def build():
 <link rel="canonical" href="{BASE}"><style>{CSS}</style><script type="application/ld+json">{faq_ld}</script></head><body>
 <header><h1>Calendario fiscal 2027 para autónomos</h1><p>Marca tu caso, mira tus plazos y añádelos a tu calendario con aviso 7 y 2 días antes. Gratis y sin registro.</p></header>
 <main>
-<p class="aviso">Fechas calculadas el {REVISADO} con las reglas de la Agencia Tributaria (si el último día es sábado, domingo o festivo, el plazo pasa al siguiente día hábil). El calendario oficial de 2027 aún no está publicado: compruébalas en el <a href="{AEAT}">calendario del contribuyente de la AEAT</a>. No es asesoramiento fiscal.</p>
+<p class="aviso">Fechas revisadas el {REVISADO} (si el último día es sábado, domingo o festivo, el plazo pasa al siguiente día hábil). Las de 2027 están contrastadas con el <a href="{AEAT}">calendario oficial de la AEAT</a>; las de enero de 2028 son calculadas. No es asesoramiento fiscal.</p>
+<div class="box" style="border:2px solid #f59e0b"><b>Novedad 2027: puede que ya no tengas que presentar el modelo 130.</b> <a href="{BASE}modelo-130-2027-quien-deja-de-presentarlo/">Mira si te afecta</a>.</div>
 <div class="box"><b>1. ¿Qué presentas?</b>{checks}</div>
 <div class="box"><b>2. Llévatelo a tu calendario</b><br>
 <button class="btn" id="dl">Descargar mis plazos (.ics)</button> <span style="color:#6b7280">Ábrelo en el móvil o el ordenador y se añaden a tu calendario.</span>
@@ -182,7 +188,7 @@ def build():
 <h2>Preguntas frecuentes</h2>{faq_html}
 <h2>Respuestas rápidas</h2><ul>{"".join(f'<li><a href="{BASE}{s}/">{html.escape(h)}</a></li>' for s, _, h, _, _ in LANDINGS)}</ul>
 </main>
-<footer>Fechas calculadas el {REVISADO} a partir de las reglas del calendario del contribuyente 2026 de la AEAT y de la Ley 39/2015 (días inhábiles); cambio de base de cotización según el art. 308 de la Ley General de la Seguridad Social.
+<footer>Fechas de 2027 contrastadas el {REVISADO} con el calendario del contribuyente 2027 de la AEAT; cambio de base de cotización según el art. 308 de la Ley General de la Seguridad Social.
 No sustituye al calendario oficial ni a tu gestoría. Página hecha con ayuda de inteligencia artificial y revisada a mano. Herramienta gratuita de OrdenEnCasa.</footer>
 <script>
 const EV={datos};
@@ -196,7 +202,7 @@ box.forEach(b=>b.addEventListener('change',pinta));pinta();
 function esc(t){{return t.replace(/\\\\/g,'\\\\\\\\').replace(/,/g,'\\\\,').replace(/;/g,'\\\\;')}}
 document.getElementById('dl').onclick=()=>{{const s=sel();const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//OrdenEnCasa//Calendario fiscal 2027//ES','X-WR-CALNAME:Mis plazos fiscales 2027'];
 EV.filter(e=>s.includes(e.g)).forEach((e,i)=>{{const f=e.f.replace(/-/g,'');const d=new Date(e.f+'T12:00:00');d.setDate(d.getDate()+1);const f2=d.toISOString().slice(0,10).replace(/-/g,'');
-L.push('BEGIN:VEVENT','UID:'+f+'-'+e.g+'-'+i+'@calendario-fiscal-2027','DTSTAMP:20261207T120000Z','DTSTART;VALUE=DATE:'+f,'DTEND;VALUE=DATE:'+f2,'SUMMARY:'+esc(e.t),'DESCRIPTION:'+esc(e.d+' Compruébalo en la AEAT.'),
+L.push('BEGIN:VEVENT','UID:'+f+'-'+e.g+'-'+i+'@calendario-fiscal-2027','DTSTAMP:20261224T220000Z','DTSTART;VALUE=DATE:'+f,'DTEND;VALUE=DATE:'+f2,'SUMMARY:'+esc(e.t),'DESCRIPTION:'+esc(e.d+' Compruébalo en la AEAT.'),
 'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Plazo fiscal en 7 días','TRIGGER:-P7D','END:VALARM','BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Plazo fiscal en 2 días','TRIGGER:-P2D','END:VALARM','END:VEVENT')}});
 L.push('END:VCALENDAR');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([L.join('\\r\\n')],{{type:'text/calendar'}}));a.download='plazos-fiscales-2027.ics';a.click()}};
 </script></body></html>"""
@@ -205,7 +211,7 @@ L.push('END:VCALENDAR');const a=document.createElement('a');a.href=URL.createObj
     open(os.path.join(OUT, "robots.txt"), "w", encoding="utf-8").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
     open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8").write(
         '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-        + "".join(f"<url><loc>{u}</loc><lastmod>2026-12-07</lastmod></url>" for u in urls) + "</urlset>\n")
+        + "".join(f"<url><loc>{u}</loc><lastmod>2026-12-24</lastmod></url>" for u in urls) + "</urlset>\n")
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     with open(os.path.join(OUT, "..", "resumen.txt"), "w", encoding="utf-8") as fh:
         for e in EV:
@@ -214,10 +220,14 @@ L.push('END:VCALENDAR');const a=document.createElement('a');a.href=URL.createObj
 
 
 LANDINGS = [
+    ("modelo-130-2027-quien-deja-de-presentarlo", ["directa"],
+     "Modelo 130 en 2027: quién deja de presentarlo",
+     "Desde el 1 de enero de 2027 no estás obligado si en tu última declaración de la renta tu cifra de negocios fue inferior a 85.000 € y la cuota diferencial salió negativa (a devolver) por un importe igual o mayor que los pagos fraccionados que hiciste por la actividad.",
+     "Si sigues obligado y facturaste menos de 250.000 €, el porcentaje baja del 20 % al 19 %. Se mantiene la exención de los profesionales con al menos el 70 % de ingresos con retención. El 4.º trimestre de 2026 (hasta el 1 de febrero de 2027) es anterior al cambio. Confírmalo con tu gestoría. Fuente: novedades del calendario del contribuyente 2027 de la AEAT."),
     ("plazo-modelo-303-cuarto-trimestre-2026", ["iva"],
      "Plazo del modelo 303 del cuarto trimestre de 2026",
      f"Hasta el {fecha_larga(habil(2027, 1, 30).isoformat())}. El plazo normal acaba el 30 de enero, pero en 2027 cae en sábado y pasa al siguiente día hábil. En el mismo plazo va el modelo 390, el resumen anual del IVA.",
-     "Si pagas domiciliando el cargo en el banco, el plazo para domiciliar acaba unos días antes (en 2026 fue el 27 de enero). Si te sale a devolver o a compensar, también lo presentas en este plazo."),
+     "Si pagas domiciliando el cargo en el banco, el plazo para domiciliar acaba unos días antes (para el cuarto trimestre de 2026, el 27 de enero de 2027). Si te sale a devolver o a compensar, también lo presentas en este plazo."),
     ("plazo-modelo-130-cuarto-trimestre-2026", ["directa", "modulos"],
      "Plazo del modelo 130 (y 131) del cuarto trimestre de 2026",
      f"Hasta el {fecha_larga(habil(2027, 1, 30).isoformat())}, porque el 30 de enero de 2027 es sábado. El 131 (módulos) tiene el mismo plazo.",
@@ -255,8 +265,8 @@ def landings():
 <style>{CSS}</style><script type="application/ld+json">{ld}</script></head><body>
 <header><h1>{html.escape(h1)}</h1><p>Respuesta corta, fechas de todo 2027 y aviso en tu móvil.</p></header><main>
 <div class="box" style="border:2px solid #1e3a8a"><b>Respuesta:</b> {html.escape(resp)}</div>
-<p>{html.escape(extra)}</p>
-<p class="aviso">Fechas calculadas el {REVISADO} con las reglas de la Agencia Tributaria; el calendario oficial de 2027 aún no está publicado. Compruébalas en el <a href="{AEAT}">calendario del contribuyente</a>. No es asesoramiento fiscal.</p>
+<p>{html.escape(extra)}</p><p><a href="{NOVEDADES}">Novedades oficiales de 2027 en la AEAT</a></p>
+<p class="aviso">Fechas revisadas el {REVISADO} con el <a href="{AEAT}">calendario oficial de la AEAT</a> (las de enero de 2028 son calculadas). No es asesoramiento fiscal.</p>
 <div class="box"><b>Que no se te pase:</b> añade estas fechas a tu calendario con aviso 7 y 2 días antes.<br>{subs}
 <br><a href="{BASE}">O elige tu caso completo (303, 130, 111, 115, 349, 347, renta…)</a></div>
 <h2>Todas las fechas de 2027</h2><table><thead><tr><th>Hasta el</th><th>Qué presentar</th></tr></thead><tbody>{filas}</tbody></table>
